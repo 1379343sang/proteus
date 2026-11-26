@@ -1,48 +1,33 @@
-# Proteus 仿真项目索引
+# 51 双向滚动点阵屏（DSN 旧档）
 
-默认分支 `proteus`。每个项目分支包含独立的说明和原始仿真文件，随附固件、源码和编译工程按项目归档。项目文件从资料目录复制，保留相对目录位置信息。
+**单片机** AT89C51  
+**Proteus 保存版本** 未从 DSN 确认，目录线索为 Proteus 7.5  
+**原始文件** `Project/aa.DSN`
 
-共 40 个条目，包括 27 个工程、6 个原理图副本、5 个空工程和 2 个标明版本的备份。空工程可打开查看，缺少固件的项目在分支说明中标记。自动保存和普通历史快照沿用前次整理范围。
+## 题目要求
 
-| 工程分支 | 类型 | 仿真主控 | Proteus 保存版本 | 随附 HEX |
-|---|---|---|---|---|
-| [555＋CD4017 LED 流水灯](https://github.com/1379343sang/proteus/tree/led-555-chaser) | 主项目 | 无 | 8.15 | — |
-| [鱼缸空工程](https://github.com/1379343sang/proteus/tree/aquarium-empty) | 空工程 | 未放置 | 8.6 | — |
-| [鱼缸 yugang 工程占位](https://github.com/1379343sang/proteus/tree/aquarium-yugang-placeholder) | 空工程 | 未放置 | 8.9 | — |
-| [鱼缸 yugang2 工程占位](https://github.com/1379343sang/proteus/tree/aquarium-yugang2-placeholder) | 空工程 | 未放置 | 8.9 | — |
-| [鱼缸定时供氧与缺水报警](https://github.com/1379343sang/proteus/tree/aquarium-oxygen) | 主项目 | AT89C52 | 9.0 | 有，格式校验通过 |
-| [51 双向滚动点阵屏（DSN 旧档）](https://github.com/1379343sang/proteus/tree/matrix-scroll-dsn) | 主项目 | AT89C51 | 未从 DSN 确认，目录线索为 Proteus 7.5 | 有，格式校验通过 |
-| [51 双向滚动点阵屏](https://github.com/1379343sang/proteus/tree/matrix-scroll-project) | 主项目 | AT89C51 | 8.6 | 有，格式校验通过 |
-| [51 倒计时报警器](https://github.com/1379343sang/proteus/tree/countdown-alarm) | 主项目 | AT89C51 | 8.15 | 有，格式校验通过 |
-| [STM32 按键与数码管实验](https://github.com/1379343sang/proteus/tree/stm32-button-basic) | 主项目 | STM32F103R6 | 8.13 | 有，格式校验通过 |
-| [DHT11 仿真目录占位](https://github.com/1379343sang/proteus/tree/dht11-placeholder-a) | 空工程 | 未放置 | 8.15 | — |
-| [DHT11 仿真1 目录占位](https://github.com/1379343sang/proteus/tree/dht11-placeholder-b) | 空工程 | 未放置 | 8.15 | — |
-| [STM32 温湿度与气体监测](https://github.com/1379343sang/proteus/tree/stm32-environment-gas) | 主项目 | STM32F103C8 | 8.15 | — |
-| [51 时钟与温度显示](https://github.com/1379343sang/proteus/tree/lcd-clock-temperature) | 主项目 | AT89C51 | 8.6 | 有，格式校验通过 |
-| [51 点阵时钟](https://github.com/1379343sang/proteus/tree/matrix-clock) | 主项目 | AT89C52 | 8.15 | 有，格式校验通过 |
-| [STM32 温湿度监测与风扇控制](https://github.com/1379343sang/proteus/tree/stm32-dht11-fan) | 主项目 | STM32F103C8 | 8.15 | 有，格式校验通过 |
-| [STM32 直流电机 PID 调速](https://github.com/1379343sang/proteus/tree/motor-pid) | 主项目 | STM32F103R6 | 8.15 | 有，格式校验通过 |
-| [八位数码管动态扫描](https://github.com/1379343sang/proteus/tree/seven-segment-scan) | 主项目 | AT89C51 | 8.9 | 有，格式校验通过 |
-| [温湿度与光照双屏显示](https://github.com/1379343sang/proteus/tree/lcd-sensor-dual-display) | 主项目 | AT89C52 | 8.15 | 有，格式校验通过 |
-| [51 数字电压表](https://github.com/1379343sang/proteus/tree/adc-voltmeter) | 主项目 | AT89C52 模型（图面 STC89C52） | 8.15 | 有，格式校验通过 |
-| [51 温湿度上下限报警](https://github.com/1379343sang/proteus/tree/dht11-threshold-alarm) | 主项目 | AT89C52 | 8.15 | 有，格式校验通过 |
-| [51 万年历与环境监测（8.6）](https://github.com/1379343sang/proteus/tree/calendar-environment-86) | 主项目 | AT89C52 | 8.6 | 有，格式校验通过 |
-| [51 万年历与环境监测（9.0）](https://github.com/1379343sang/proteus/tree/calendar-environment-90) | 主项目 | AT89C52 | 9.0 | 有，格式校验通过 |
-| [51 双向滚动点阵屏（DSN 旧档）（作业目录）](https://github.com/1379343sang/proteus/tree/matrix-scroll-homework-dsn) | 原理图相同的副本 | AT89C51 | 未从 DSN 确认，目录线索为 Proteus 7.5 | 有，格式校验通过 |
-| [上下左右数风流人物点阵屏](https://github.com/1379343sang/proteus/tree/matrix-scroll-homework) | 主项目 | AT89C51 | 8.15 | 有，格式校验通过 |
-| [51 双向滚动点阵屏（DSN 旧档）（复制目录）](https://github.com/1379343sang/proteus/tree/matrix-scroll-copy-dsn) | 原理图相同的副本 | AT89C51 | 未从 DSN 确认，目录线索为 Proteus 7.5 | 有，格式校验通过 |
-| [上下左右数风流人物点阵屏（复制目录）](https://github.com/1379343sang/proteus/tree/matrix-scroll-homework-copy) | 原理图相同的副本 | AT89C51 | 8.15 | 有，格式校验通过 |
-| [51 串口查询与中断收发](https://github.com/1379343sang/proteus/tree/uart-poll-interrupt) | 主项目 | AT89C51 | 8.15 | 有，格式校验通过 |
-| [51 加热控制电路](https://github.com/1379343sang/proteus/tree/oven-heating) | 主项目 | AT89C51 | 8.15 | — |
-| [实验一 · 可反向 LED 流水灯](https://github.com/1379343sang/proteus/tree/lab-1-led) | 主项目 | AT89C51 | 8.15 | 有，格式校验通过 |
-| [实验二 · 数码管倒计时](https://github.com/1379343sang/proteus/tree/lab-2-countdown) | 主项目 | AT89C51 | 8.15 | 有，格式校验通过 |
-| [51 串口查询与中断收发（实验三）](https://github.com/1379343sang/proteus/tree/lab-3-uart) | 原理图相同的副本 | AT89C51 | 8.15 | 有，格式校验通过 |
-| [实验四 · 串口数码管接口](https://github.com/1379343sang/proteus/tree/lab-4-uart-display) | 主项目 | AT89C51 | 8.15 | — |
-| [STM32 按键计数与定时显示](https://github.com/1379343sang/proteus/tree/stm32-button-timed) | 主项目 | STM32F103R6 | 8.13 | 有，格式校验通过 |
-| [STM32 按键计数与定时显示（复制目录）](https://github.com/1379343sang/proteus/tree/stm32-button-timed-copy) | 原理图相同的副本 | STM32F103R6 | 8.13 | 有，格式校验通过 |
-| [STM32 直流电机闭环调速](https://github.com/1379343sang/proteus/tree/motor-speed) | 主项目 | STM32F103R6 | 8.13 | 有，格式校验通过 |
-| [STM32 电机调速与按键停机](https://github.com/1379343sang/proteus/tree/motor-speed-stop) | 主项目 | STM32F103R6 | 8.13 | 有，格式校验通过 |
-| [51 串口查询与中断收发（电脑串口目录）](https://github.com/1379343sang/proteus/tree/pc-uart-led-folder) | 原理图相同的副本 | AT89C51 | 8.15 | 有，格式校验通过 |
-| [51 数码管反应游戏机](https://github.com/1379343sang/proteus/tree/seven-segment-game) | 主项目 | AT89C52 | 8.6 | 有，格式校验通过 |
-| [555＋CD4017 流水灯（8.9 备份）](https://github.com/1379343sang/proteus/tree/led-555-chaser-89) | 版本备份 | 无 | 8.9 | — |
-| [鱼缸控制（8.6 备份）](https://github.com/1379343sang/proteus/tree/aquarium-oxygen-86) | 版本备份 | AT89C52 | 8.6 | — |
+以行列扫描输出滚动字模。
+
+## 主要器件与接线
+
+红色 8×8 点阵、74HC138 和 74HC595。配套源码中 P0.0–P0.3 控制译码，P0.4／P0.7 为串行数据，P0.5／P0.6 为移位时钟／锁存。
+
+## 功能说明
+
+同系列固件含滚动方向与内容切换。旧图的按键接线与配套程序需对照。
+
+## 打开与使用
+
+1. 用支持 ISIS DSN 的 Proteus 打开；有原目录 7.5 线索，旧档实际保存版本待确认。 工程文件 [aa.DSN](project/Project/aa.DSN)。
+2. 双击主控，在 **Program File** 中选 [aa.hex](project/Project/C-%E4%BB%BF%E7%9C%9F/aa.hex)，路径为 `project/Project/C-仿真/aa.hex`。**Clock Frequency** 为 12 MHz（依据同系列工程，打开时核对）。
+3. 用可读取 DSN 的版本打开，重新绑定本分支 HEX，启动后先看各点阵是否完整，再逐个测试按键。
+
+## 编译与验证范围
+
+编译工具为 **Keil µVision / C51**。本次整理未重新编译，Proteus 运行验证未执行。 已检查随附 Intel HEX 的记录校验和、结束记录及数据长度，包含 1,787 字节有效记录。
+
+## 项目来源
+
+来自用户提供的本地工程及同目录资料。项目作者及外部参考未在现有资料中确认。
+
+[返回 proteus 项目总目录](https://github.com/1379343sang/proteus/tree/proteus)
