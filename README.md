@@ -48,3 +48,12 @@
 | [鱼缸控制（8.6 备份）](https://github.com/1379343sang/proteus/tree/aquarium-oxygen-86) | 版本备份 | AT89C52 | 8.6 | — |
 | [基于 STM32 的烘箱 PID 温度控制系统](https://github.com/1379343sang/proteus/tree/stm32-oven-pid) | 主项目 | STM32F103R6 | 8.15 | 有，格式校验通过 |
 | [51 单片机十字路口交通灯控制系统](https://github.com/1379343sang/proteus/tree/traffic-light-uart) | 主项目 | 80C51 | 9.0 | 有，格式校验通过 |
+
+## 2026 年 12 月项目
+
+- [8086 打地鼠反应速度测试仪](https://github.com/1379343sang/proteus/tree/8086-whack-a4-k2)
+- [51 单片机 16×8 LED 滚动点阵](https://github.com/1379343sang/proteus/tree/matrix16x8-scroll)
+- [STM32 DS18B20 实时温度报警器（LCD1602）](https://github.com/1379343sang/proteus/tree/stm32-ds18b20-lcd-alarm)
+- [STM32 DS18B20 四位数码管温度报警器（三键快速版）](https://github.com/1379343sang/proteus/tree/stm32-ds18b20-seg4-alarm)
+- [STM32 DHT11 四位数码管温度报警器](https://github.com/1379343sang/proteus/tree/stm32-dht11-seg4-alarm)
+- [STM32 DHT11 LCD1602 温度报警器（改版基线）](https://github.com/1379343sang/proteus/tree/stm32-dht11-lcd-alarm)
