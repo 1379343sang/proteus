@@ -57,3 +57,10 @@
 - [STM32 DS18B20 四位数码管温度报警器（三键快速版）](https://github.com/1379343sang/proteus/tree/stm32-ds18b20-seg4-alarm)
 - [STM32 DHT11 四位数码管温度报警器](https://github.com/1379343sang/proteus/tree/stm32-dht11-seg4-alarm)
 - [STM32 DHT11 LCD1602 温度报警器（改版基线）](https://github.com/1379343sang/proteus/tree/stm32-dht11-lcd-alarm)
+
+## 8×8 点阵与交通灯项目
+
+- [51 单片机 8×8 单点阵数字滚动显示](https://github.com/1379343sang/proteus/tree/matrix8x8-5034)
+- [51 单片机交通灯倒计时与启停控制](https://github.com/1379343sang/proteus/tree/traffic-single-start-pause)
+- [双 51 单片机串口主从交通灯](https://github.com/1379343sang/proteus/tree/traffic-uart-master-slave)
+- [51 单片机带方向选择的多模式交通灯](https://github.com/1379343sang/proteus/tree/traffic-directional-pause)
